@@ -5,6 +5,7 @@
 
 | Package | Current | Target | Blocker | Type | Revisit condition | Recorded |
 | ------- | ------- | ------ | ------- | ---- | ----------------- | -------- |
+| @types/node | 22.20.5 | 26 | package.json の engines が node >=22.18 のため、型定義も 22 系に揃える（方針による見送り。dependabot.yml で major を ignore） | infra | engines の node 下限を 26 系へ上げたとき | 2026-12-19 |
 
 <!--
 運用メモ:

@@ -17,3 +17,7 @@ updates:
       npm:
         patterns:
           - "*"
+    ignore:
+      # engines が node >=22.18 のため型定義も 22 系に揃える（docs/dependency-debt.md 参照）
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
